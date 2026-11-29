@@ -1,0 +1,390 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd"
+         id="WebApp_ID" version="4.0">
+    <display-name>Placement_Analysis_Dashboard</display-name>
+
+    <welcome-file-list>
+        <welcome-file>index.jsp</welcome-file>
+        <welcome-file>index.html</welcome-file>
+    </welcome-file-list>
+
+    <!-- Authentication Filter - Runs FIRST -->
+    <filter>
+        <filter-name>AuthenticationFilter</filter-name>
+        <filter-class>com.nlogistic.filter.AuthenticationFilter</filter-class>
+    </filter>
+    <filter-mapping>
+        <filter-name>AuthenticationFilter</filter-name>
+        <url-pattern>/app/*</url-pattern>
+        <dispatcher>REQUEST</dispatcher>
+        <dispatcher>FORWARD</dispatcher>
+        <dispatcher>INCLUDE</dispatcher>
+    </filter-mapping>
+
+    <!-- Authorization Filter - Runs SECOND -->
+    <filter>
+        <filter-name>AuthorizationFilter</filter-name>
+        <filter-class>com.nlogistic.filter.AuthorizationFilter</filter-class>
+    </filter>
+    <filter-mapping>
+        <filter-name>AuthorizationFilter</filter-name>
+        <url-pattern>/app/*</url-pattern>
+        <dispatcher>REQUEST</dispatcher>
+        <dispatcher>FORWARD</dispatcher>
+        <dispatcher>INCLUDE</dispatcher>
+    </filter-mapping>
+
+    <!-- Session timeout (30 minutes) -->
+    <session-config>
+        <session-timeout>30</session-timeout>
+        <cookie-config>
+            <http-only>true</http-only>
+            <secure>false</secure>
+            <max-age>1800</max-age>
+        </cookie-config>
+        <tracking-mode>COOKIE</tracking-mode>
+    </session-config>
+
+    <!-- Error pages -->
+    <error-page>
+        <error-code>403</error-code>
+        <location>/error/403.jsp</location>
+    </error-page>
+    <error-page>
+        <error-code>404</error-code>
+        <location>/error/404.jsp</location>
+    </error-page>
+    <error-page>
+        <error-code>500</error-code>
+        <location>/error/500.jsp</location>
+    </error-page>
+    <error-page>
+        <exception-type>java.lang.Exception</exception-type>
+        <location>/error/500.jsp</location>
+    </error-page>
+
+    <!-- Servlet Declarations (explicit registration for @WebServlet) -->
+    <servlet>
+        <servlet-name>LoginAction</servlet-name>
+        <servlet-class>com.nlogistic.controller.auth.LoginAction</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>LoginAction</servlet-name>
+        <url-pattern>/auth/login</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>LogoutAction</servlet-name>
+        <servlet-class>com.nlogistic.controller.auth.LogoutAction</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>LogoutAction</servlet-name>
+        <url-pattern>/auth/logout</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>RegisterAction</servlet-name>
+        <servlet-class>com.nlogistic.controller.auth.RegisterAction</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>RegisterAction</servlet-name>
+        <url-pattern>/auth/register</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>ForgotPasswordAction</servlet-name>
+        <servlet-class>com.nlogistic.controller.auth.ForgotPasswordAction</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ForgotPasswordAction</servlet-name>
+        <url-pattern>/auth/forgot-password</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>ResetPasswordAction</servlet-name>
+        <servlet-class>com.nlogistic.controller.auth.ResetPasswordAction</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ResetPasswordAction</servlet-name>
+        <url-pattern>/auth/reset-password</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>AccessDeniedAction</servlet-name>
+        <servlet-class>com.nlogistic.controller.auth.AccessDeniedAction</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AccessDeniedAction</servlet-name>
+        <url-pattern>/auth/access-denied</url-pattern>
+    </servlet-mapping>
+
+    <!-- Dashboard Servlets -->
+    <servlet>
+        <servlet-name>StudentDashboardAction</servlet-name>
+        <servlet-class>com.nlogistic.controller.dashboard.StudentDashboardAction</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>StudentDashboardAction</servlet-name>
+        <url-pattern>/app/student/dashboard</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>ExecutiveDashboardAction</servlet-name>
+        <servlet-class>com.nlogistic.controller.dashboard.ExecutiveDashboardAction</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ExecutiveDashboardAction</servlet-name>
+        <url-pattern>/app/executive/dashboard</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>CoordinatorDashboardAction</servlet-name>
+        <servlet-class>com.nlogistic.controller.dashboard.CoordinatorDashboardAction</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>CoordinatorDashboardAction</servlet-name>
+        <url-pattern>/app/coordinator/dashboard</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>HodDashboardAction</servlet-name>
+        <servlet-class>com.nlogistic.controller.dashboard.HodDashboardAction</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>HodDashboardAction</servlet-name>
+        <url-pattern>/app/hod/dashboard</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>CommitteeDashboardAction</servlet-name>
+        <servlet-class>com.nlogistic.controller.dashboard.CommitteeDashboardAction</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>CommitteeDashboardAction</servlet-name>
+        <url-pattern>/app/committee/dashboard</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>ConsultantDashboardAction</servlet-name>
+        <servlet-class>com.nlogistic.controller.dashboard.ConsultantDashboardAction</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ConsultantDashboardAction</servlet-name>
+        <url-pattern>/app/consultant/dashboard</url-pattern>
+    </servlet-mapping>
+
+    <!-- Placement Executive: Corporate Registration & Recruiter Onboarding -->
+    <servlet>
+        <servlet-name>CorporateOnboardingAction</servlet-name>
+        <servlet-class>com.nlogistic.controller.placement.CorporateOnboardingAction</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>CorporateOnboardingAction</servlet-name>
+        <url-pattern>/app/executive/corporate-onboarding</url-pattern>
+    </servlet-mapping>
+
+    <!-- Placement Executive: Notice Builder & AI Generator -->
+    <servlet>
+        <servlet-name>NoticeBuilderAction</servlet-name>
+        <servlet-class>com.nlogistic.controller.placement.NoticeBuilderAction</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>NoticeBuilderAction</servlet-name>
+        <url-pattern>/app/executive/notice-builder</url-pattern>
+    </servlet-mapping>
+
+    <!-- Placement Executive: Notice Builder API Endpoint -->
+    <servlet>
+        <servlet-name>NoticeApiAction</servlet-name>
+        <servlet-class>com.nlogistic.controller.placement.NoticeApiAction</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>NoticeApiAction</servlet-name>
+        <url-pattern>/app/executive/notice-builder/api/*</url-pattern>
+    </servlet-mapping>
+
+    <!-- Public Recruiter / HR Registration Portal -->
+    <servlet>
+        <servlet-name>HrRegisterAction</servlet-name>
+        <servlet-class>com.nlogistic.controller.hr.HrRegisterAction</servlet-class>
+        <multipart-config>
+            <max-file-size>10485760</max-file-size>
+            <max-request-size>20971520</max-request-size>
+            <file-size-threshold>1048576</file-size-threshold>
+        </multipart-config>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>HrRegisterAction</servlet-name>
+        <url-pattern>/hr/register</url-pattern>
+    </servlet-mapping>
+
+    <!-- Placement Executive: Placement Drives & JD AI Extraction -->
+    <servlet>
+        <servlet-name>PlacementDriveAction</servlet-name>
+        <servlet-class>com.nlogistic.controller.placement.PlacementDriveAction</servlet-class>
+        <multipart-config>
+            <max-file-size>15728640</max-file-size>
+            <max-request-size>31457280</max-request-size>
+            <file-size-threshold>2097152</file-size-threshold>
+        </multipart-config>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>PlacementDriveAction</servlet-name>
+        <url-pattern>/app/executive/placement-drives</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>PlacementDriveAction</servlet-name>
+        <url-pattern>/app/executive/placement-drives/*</url-pattern>
+    </servlet-mapping>
+
+    <!-- Student Portal: Placement AI & Suitability Analysis -->
+    <servlet>
+        <servlet-name>StudentPortalAction</servlet-name>
+        <servlet-class>com.nlogistic.controller.student.StudentPortalAction</servlet-class>
+        <multipart-config>
+            <max-file-size>10485760</max-file-size>
+            <max-request-size>20971520</max-request-size>
+            <file-size-threshold>2097152</file-size-threshold>
+        </multipart-config>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>StudentPortalAction</servlet-name>
+        <url-pattern>/app/student/portal</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>StudentPortalAction</servlet-name>
+        <url-pattern>/app/student/portal/*</url-pattern>
+    </servlet-mapping>
+
+    <!-- Module 8: Centralized Document & Offer Letter Module -->
+    <servlet>
+        <servlet-name>DocumentManagementAction</servlet-name>
+        <servlet-class>com.nlogistic.controller.placement.DocumentManagementAction</servlet-class>
+        <multipart-config>
+            <max-file-size>15728640</max-file-size>
+            <max-request-size>31457280</max-request-size>
+            <file-size-threshold>2097152</file-size-threshold>
+        </multipart-config>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>DocumentManagementAction</servlet-name>
+        <url-pattern>/app/executive/documents</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>DocumentManagementAction</servlet-name>
+        <url-pattern>/app/executive/documents/*</url-pattern>
+    </servlet-mapping>
+
+    <!-- Module 6: AI-Assisted Academic Marksheet Verification -->
+    <servlet>
+        <servlet-name>AcademicVerificationAction</servlet-name>
+        <servlet-class>com.nlogistic.controller.placement.AcademicVerificationAction</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AcademicVerificationAction</servlet-name>
+        <url-pattern>/app/executive/academic-verification</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>AcademicVerificationAction</servlet-name>
+        <url-pattern>/app/executive/academic-verification/*</url-pattern>
+    </servlet-mapping>
+
+    <!-- Student: My Offer Letters -->
+    <servlet>
+        <servlet-name>StudentOfferAction</servlet-name>
+        <servlet-class>com.nlogistic.controller.student.StudentOfferAction</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>StudentOfferAction</servlet-name>
+        <url-pattern>/app/student/offers</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>StudentOfferAction</servlet-name>
+        <url-pattern>/app/student/offers/*</url-pattern>
+    </servlet-mapping>
+
+    <!-- Student: Profile Photo -->
+    <servlet>
+        <servlet-name>StudentPhotoAction</servlet-name>
+        <servlet-class>com.nlogistic.controller.student.StudentPhotoAction</servlet-class>
+        <multipart-config>
+            <max-file-size>3145728</max-file-size>
+            <max-request-size>6291456</max-request-size>
+            <file-size-threshold>524288</file-size-threshold>
+        </multipart-config>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>StudentPhotoAction</servlet-name>
+        <url-pattern>/app/student/photo</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>StudentPhotoAction</servlet-name>
+        <url-pattern>/app/student/photo/*</url-pattern>
+    </servlet-mapping>
+
+    <!-- Module 2: Student Profile & Portfolio Module -->
+    <servlet>
+        <servlet-name>StudentProfileAction</servlet-name>
+        <servlet-class>com.nlogistic.controller.student.StudentProfileAction</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>StudentProfileAction</servlet-name>
+        <url-pattern>/app/student/profile</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>StudentAcademicAction</servlet-name>
+        <servlet-class>com.nlogistic.controller.student.StudentAcademicAction</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>StudentAcademicAction</servlet-name>
+        <url-pattern>/app/student/academics</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>StudentAcademicAction</servlet-name>
+        <url-pattern>/app/student/academics/*</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>StudentDocumentVaultAction</servlet-name>
+        <servlet-class>com.nlogistic.controller.student.StudentDocumentVaultAction</servlet-class>
+        <multipart-config>
+            <max-file-size>15728640</max-file-size>
+            <max-request-size>31457280</max-request-size>
+            <file-size-threshold>2097152</file-size-threshold>
+        </multipart-config>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>StudentDocumentVaultAction</servlet-name>
+        <url-pattern>/app/student/vault</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>StudentDocumentVaultAction</servlet-name>
+        <url-pattern>/app/student/vault/*</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>StudentPortfolioAction</servlet-name>
+        <servlet-class>com.nlogistic.controller.student.StudentPortfolioAction</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>StudentPortfolioAction</servlet-name>
+        <url-pattern>/app/student/portfolio</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>StudentPortfolioAction</servlet-name>
+        <url-pattern>/app/student/portfolio/*</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>StudentApplicationHistoryAction</servlet-name>
+        <servlet-class>com.nlogistic.controller.student.StudentApplicationHistoryAction</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>StudentApplicationHistoryAction</servlet-name>
+        <url-pattern>/app/student/applications</url-pattern>
+    </servlet-mapping>
+
+</web-app>

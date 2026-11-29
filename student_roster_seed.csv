@@ -1,0 +1,101 @@
+roll_number,name,email,type,status,profile_status
+261700,Rohan Kumar Desai,rohan.desai@student.com,EXISTING_CONFIRMED,ACTIVE,ACTIVE
+261701,Demo Student 261701,demo.261701@example.invalid,SYNTHETIC_TEST_RECORD,INACTIVE,INACTIVE
+261702,Nidhi Sharma,nidhi.sharma.261702@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261703,Bhavesh More,bhavesh.more.261703@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261704,Eshan Kumar,eshan.kumar.261704@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261705,Tej Panchal,tej.panchal.261705@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261706,Bhumi Singh,bhumi.singh.261706@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261707,Atharv Desai,atharv.desai.261707@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261708,Roshan Kumar Dubey,roshan.kumar.dubey.261708@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261709,Bappi Singh,bappi.singh.261709@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261710,Yash Bhave,yash.bhave.261710@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261711,Demo Student 261711,demo.261711@example.invalid,SYNTHETIC_TEST_RECORD,INACTIVE,INACTIVE
+261712,Jagrat Mogaveera,jagrat.mogaveera.261712@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261713,Khushi Singh,khushi.singh.261713@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261714,Jainam Jain,jainam.jain.261714@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261715,Mohit Gupta,mohit.gupta.261715@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261716,Omraj Singh,omraj.singh.261716@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261717,Bikram Shrestha,bikram.shrestha.261717@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261718,Bhumi Singh,bhumi.singh.261718@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261719,Ayush Singh,ayush.singh.261719@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261720,Demo Student 261720,demo.261720@example.invalid,SYNTHETIC_TEST_RECORD,INACTIVE,INACTIVE
+261721,Demo Student 261721,demo.261721@example.invalid,SYNTHETIC_TEST_RECORD,INACTIVE,INACTIVE
+261722,Satyam yadav,satyam.yadav.261722@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261723,Haresh Prajapati,haresh.prajapati.261723@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261724,Priyanshu Pandey,priyanshu.pandey.261724@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261725,Tuhin Maji,tuhin.maji.261725@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261726,Sneha Dubey,sneha.dubey.261726@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261727,Preet Jain,preet.jain.261727@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261728,Harshit Prajapati,harshit.prajapati.261728@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261729,Omkar Prajapati,omkar.prajapati.261729@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261730,Shivani Mishra,shivani.mishra.261730@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261731,Harsh Aair,harsh.aair.261731@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261732,Sanika Rewde,sanika.rewde.261732@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261733,Ujjal Samanta,ujjal.samanta.261733@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261734,Kunal Shetty,kunal.shetty.261734@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261735,Nandani Singh,nandani.singh.261735@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261736,Demo Student 261736,demo.261736@example.invalid,SYNTHETIC_TEST_RECORD,INACTIVE,INACTIVE
+261737,Demo Student 261737,demo.261737@example.invalid,SYNTHETIC_TEST_RECORD,INACTIVE,INACTIVE
+261738,Manav chaurasia,manav.chaurasia.261738@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261739,Vinit Singh,vinit.singh.261739@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261740,Devisri chirraboina,devisri.chirraboina.261740@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261741,Shivani Pandey,shivani.pandey.261741@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261742,Anushka Arwari,anushka.arwari.261742@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261743,Janvi Verma,janvi.verma.261743@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261744,Mustansir Badani,mustansir.badani.261744@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261745,Demo Student 261745,demo.261745@example.invalid,SYNTHETIC_TEST_RECORD,INACTIVE,INACTIVE
+261746,Abhay Verma,abhay.verma.261746@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261747,Saarah shaikh,saarah.shaikh.261747@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261748,Karan Gupta,karan.gupta.261748@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261749,Mansi Patel,mansi.patel.261749@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261750,Pooja jaiswar,pooja.jaiswar.261750@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261751,Satyarth Shukla,satyarth.shukla.261751@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261752,Rishika Singh,rishika.singh.261752@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261753,Aaryan Malvadkar,aaryan.malvadkar.261753@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261754,Demo Student 261754,demo.261754@example.invalid,SYNTHETIC_TEST_RECORD,INACTIVE,INACTIVE
+261755,Arnav bodke,arnav.bodke.261755@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261756,Rajat Ghosh,rajat.ghosh.261756@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261757,Pragati Thakur,pragati.thakur.261757@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261758,Yash Urwa,yash.urwa.261758@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261759,Faiz chaudhary,faiz.chaudhary.261759@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261760,Aakansha Singh,aakansha.singh.261760@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261761,Rohan Meshram,rohan.meshram.261761@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261762,Demo Student 261762,demo.261762@example.invalid,SYNTHETIC_TEST_RECORD,INACTIVE,INACTIVE
+261763,Demo Student 261763,demo.261763@example.invalid,SYNTHETIC_TEST_RECORD,INACTIVE,INACTIVE
+261764,Demo Student 261764,demo.261764@example.invalid,SYNTHETIC_TEST_RECORD,INACTIVE,INACTIVE
+261765,Summit Sutare,summit.sutare.261765@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261766,Vikas Yadav,vikas.yadav.261766@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261767,Demo Student 261767,demo.261767@example.invalid,SYNTHETIC_TEST_RECORD,INACTIVE,INACTIVE
+261768,KANAK JAISWAL,kanak.jaiswal.261768@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261769,Aryan Singh,aryan.singh.261769@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261770,Rajeev Mandover,rajeev.mandover.261770@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261771,Aryan Dube,aryan.dube.261771@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261772,Sujal Atak,sujal.atak.261772@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261773,Sakshi Chavan,sakshi.chavan.261773@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261774,Sahil Tiwari,sahil.tiwari.261774@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261775,Omkar Satam,omkar.satam.261775@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261776,Riya yadav,riya.yadav.261776@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261777,Demo Student 261777,demo.261777@example.invalid,SYNTHETIC_TEST_RECORD,INACTIVE,INACTIVE
+261778,Abhishek Pulami,abhishek.pulami.261778@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261779,Demo Student 261779,demo.261779@example.invalid,SYNTHETIC_TEST_RECORD,INACTIVE,INACTIVE
+261780,khushi Gupta,khushi.gupta.261780@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261781,Vedant Singh,vedant.singh.261781@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261782,Demo Student 261782,demo.261782@example.invalid,SYNTHETIC_TEST_RECORD,INACTIVE,INACTIVE
+261783,Disha Pal,disha.pal.261783@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261784,Shreya Gholap,shreya.gholap.261784@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261785,Demo Student 261785,demo.261785@example.invalid,SYNTHETIC_TEST_RECORD,INACTIVE,INACTIVE
+261786,Sweta Jaiswar,sweta.jaiswar.261786@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261787,Shreeya Ambekar,shreeya.ambekar.261787@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261788,Gauri Tiwari,gauri.tiwari.261788@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261789,Leena Talukder,leena.talukder.261789@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261790,Sai Prasad,sai.prasad.261790@student.tcsc.edu.in,SUPPLIED_CONFIRMED,ACTIVE,ACTIVE
+261791,Demo Student 261791,demo.261791@example.invalid,SYNTHETIC_TEST_RECORD,INACTIVE,INACTIVE
+261792,Demo Student 261792,demo.261792@example.invalid,SYNTHETIC_TEST_RECORD,INACTIVE,INACTIVE
+261793,Demo Student 261793,demo.261793@example.invalid,SYNTHETIC_TEST_RECORD,INACTIVE,INACTIVE
+261794,Demo Student 261794,demo.261794@example.invalid,SYNTHETIC_TEST_RECORD,INACTIVE,INACTIVE
+261795,Demo Student 261795,demo.261795@example.invalid,SYNTHETIC_TEST_RECORD,INACTIVE,INACTIVE
+261796,Demo Student 261796,demo.261796@example.invalid,SYNTHETIC_TEST_RECORD,INACTIVE,INACTIVE
+261797,Demo Student 261797,demo.261797@example.invalid,SYNTHETIC_TEST_RECORD,INACTIVE,INACTIVE
+261798,Demo Student 261798,demo.261798@example.invalid,SYNTHETIC_TEST_RECORD,INACTIVE,INACTIVE
+261799,Demo Student 261799,demo.261799@example.invalid,SYNTHETIC_TEST_RECORD,INACTIVE,INACTIVE
