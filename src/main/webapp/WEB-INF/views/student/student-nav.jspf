@@ -1,0 +1,73 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8"%>
+<%
+    String currentNav = (String) request.getAttribute("activeNav");
+    if (currentNav == null) currentNav = "";
+%>
+<nav class="navbar navbar-expand-lg navbar-dark navbar-custom py-2 py-lg-3">
+    <div class="container">
+        <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="${pageContext.request.contextPath}/app/student/dashboard">
+            <i class="fa-solid fa-graduation-cap fs-4 text-white"></i> 
+            <span class="text-white">ThakurPlacer</span>
+        </a>
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#studentNavMenu" aria-controls="studentNavMenu" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="studentNavMenu">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0 ms-lg-3 gap-1">
+                <li class="nav-item">
+                    <a class="nav-link py-2 px-3 rounded-pill <%= "dashboard".equals(currentNav) ? "active fw-bold text-white bg-white bg-opacity-25" : "text-white text-opacity-75" %>" href="${pageContext.request.contextPath}/app/student/dashboard">
+                        <i class="fa-solid fa-house me-1"></i> Dashboard
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link py-2 px-3 rounded-pill <%= "profile".equals(currentNav) ? "active fw-bold text-white bg-white bg-opacity-25" : "text-white text-opacity-75" %>" href="${pageContext.request.contextPath}/app/student/profile">
+                        <i class="fa-solid fa-user me-1"></i> My Profile
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link py-2 px-3 rounded-pill <%= "vault".equals(currentNav) ? "active fw-bold text-white bg-white bg-opacity-25" : "text-white text-opacity-75" %>" href="${pageContext.request.contextPath}/app/student/vault">
+                        <i class="fa-solid fa-box-archive me-1"></i> Document Vault
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link py-2 px-3 rounded-pill <%= "portfolio".equals(currentNav) ? "active fw-bold text-white bg-white bg-opacity-25" : "text-white text-opacity-75" %>" href="${pageContext.request.contextPath}/app/student/portfolio">
+                        <i class="fa-solid fa-briefcase me-1"></i> Portfolio
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link py-2 px-3 rounded-pill <%= "applications".equals(currentNav) ? "active fw-bold text-white bg-white bg-opacity-25" : "text-white text-opacity-75" %>" href="${pageContext.request.contextPath}/app/student/applications">
+                        <i class="fa-solid fa-paper-plane me-1"></i> Applications
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link py-2 px-3 rounded-pill <%= "offers".equals(currentNav) ? "active fw-bold text-white bg-white bg-opacity-25" : "text-white text-opacity-75" %>" href="${pageContext.request.contextPath}/app/student/offers">
+                        <i class="fa-solid fa-award me-1"></i> Offer Letters
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link py-2 px-3 rounded-pill <%= "student-portal".equals(currentNav) ? "active fw-bold text-white bg-white bg-opacity-25" : "text-white text-opacity-75" %>" href="${pageContext.request.contextPath}/app/student/portal">
+                        <i class="fa-solid fa-wand-magic-sparkles me-1"></i> Placement AI
+                    </a>
+                </li>
+            </ul>
+            <div class="d-flex flex-wrap align-items-center justify-content-between justify-content-lg-end gap-2 gap-lg-3 pt-3 pt-lg-0 mt-2 mt-lg-0 border-top border-lg-0 border-white border-opacity-25">
+                <div class="d-flex align-items-center gap-2">
+                    <img src="${pageContext.request.contextPath}/app/student/photo" alt="Photo" class="rounded-circle border border-2 border-white shadow-sm" style="width: 38px; height: 38px; object-fit: cover;" onerror="this.style.display='none'; if(this.nextElementSibling) this.nextElementSibling.style.display='flex';">
+                    <div class="rounded-circle bg-white text-primary align-items-center justify-content-center fw-bold shadow-sm" style="width: 38px; height: 38px; font-size: 1rem; display: none;">
+                        ${not empty user.fullName ? user.fullName.substring(0, 1).toUpperCase() : 'S'}
+                    </div>
+                    <div class="text-start text-white">
+                        <div class="fw-bold small lh-sm">${user.fullName}</div>
+                        <small class="opacity-75 d-block" style="font-size: 0.75rem;">${user.email}</small>
+                    </div>
+                </div>
+                <div class="d-flex align-items-center gap-2">
+                    <span class="role-badge shadow-sm"><i class="fa-solid fa-user-graduate me-1"></i> ${user.role}</span>
+                    <a href="${pageContext.request.contextPath}/auth/logout" class="btn btn-outline-light btn-sm rounded-pill px-3" title="Sign Out">
+                        <i class="fa-solid fa-right-from-bracket me-1"></i> Logout
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</nav>
