@@ -1,0 +1,33 @@
+<%@ page import="com.nlogistic.model.User" %>
+<%@ page import="com.nlogistic.model.UserSession" %>
+<%@ page import="com.nlogistic.service.AuthorizationService" %>
+<%@ page import="com.nlogistic.service.SessionService" %>
+<%@ page import="java.util.Optional" %>
+<%
+    // Lightweight auth guard for JSPs - additional check only
+    // Primary protection is via AuthenticationFilter and AuthorizationFilter
+    // 'session' is an implicit JSP object - use it directly
+    User user = (session != null) ? (User) session.getAttribute("user") : null;
+    String sessionToken = (session != null) ? (String) session.getAttribute("sessionToken") : null;
+
+    boolean isAuthenticated = false;
+    AuthorizationService authzService = null;
+
+    if (user != null && sessionToken != null) {
+        SessionService sessionService = new SessionService();
+        Optional<UserSession> sessionOpt = sessionService.validateSession(sessionToken);
+        if (sessionOpt.isPresent() && sessionOpt.get().getUserId().equals(user.getUserId())) {
+            isAuthenticated = true;
+            authzService = new AuthorizationService();
+        }
+    }
+
+    if (!isAuthenticated) {
+        response.sendRedirect(request.getContextPath() + "/auth/login");
+        return;
+    }
+
+    // Expose user and authzService to including JSP
+    pageContext.setAttribute("authUser", user);
+    pageContext.setAttribute("authzService", authzService);
+%>
